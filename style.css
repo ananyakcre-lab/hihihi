@@ -1,0 +1,38 @@
+
+
+#potato{
+    background-color: lightcyan;
+    font-family: "Delius", cursive;
+    border-radius: 100px;
+    border-width: 1px;
+    width: 100px;
+    height: 50px;
+}
+
+.delius-regular {
+  font-family: "Delius", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.words{
+    font-family: "Delius", cursive;
+    color:teal;
+}
+#image{
+    height: 200px;
+    border-radius: 40px;
+    border-width:2px;
+    border-color:rgb(27, 179, 172);
+    border-style:double;
+    box-shadow: 10px 10px 5px rgb(192, 232, 236);
+
+}
+
+#div1{
+    padding: 10px;
+    border-radius:50px;
+    border-width:0px;
+    background-color: lightcyan;
+
+}
